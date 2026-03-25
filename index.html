@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>📚 Smart Study Planner</h1>
+
+        <input type="text" id="subject" placeholder="Enter Subject">
+
+        <input type="number" id="time" placeholder="Available Time (minutes)">
+
+        <select id="mood">
+            <option value="">Select Mood</option>
+            <option value="energetic">😃 Energetic</option>
+            <option value="normal">🙂 Normal</option>
+            <option value="tired">😴 Tired</option>
+            <option value="stressed">😫 Stressed</option>
+        </select>
+
+        <button onclick="generatePlan()">Generate Plan</button>
+
+        <div id="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
